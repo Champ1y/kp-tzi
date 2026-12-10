@@ -1,0 +1,55 @@
+{
+  "model": "DeepPavlov/rubert-base-cased",
+  "num_layers": 12,
+  "idf": false,
+  "rescale_with_baseline": false,
+  "hash": "DeepPavlov/rubert-base-cased_L12_no-idf_version=0.3.12(hug_trans=4.51.3)_fast-tokenizer",
+  "documents": 420,
+  "segments": 1022,
+  "max_model_tokens": 226,
+  "chunking": "90 source evaluation tokens; entity intervals not split; no truncation",
+  "aggregation": "source-token-weighted mean of segment scores per document; unweighted mean over documents",
+  "same_detected_spans_for_both_methods": true,
+  "seed": 12012,
+  "methods": {
+    "synonymic": {
+      "precision": 0.8998624842394696,
+      "recall": 0.9120210069874822,
+      "f1": 0.9058440187227689
+    },
+    "masked": {
+      "precision": 0.6028550716166302,
+      "recall": 0.6599068714140089,
+      "f1": 0.6291150561698584
+    }
+  },
+  "paired_f1_difference": {
+    "mean": 0.27672896255291035,
+    "bootstrap_95_ci": [
+      0.2591336428848343,
+      0.29356254463041587
+    ],
+    "synonymic_higher_documents": 364,
+    "equal_documents": 55,
+    "numerical_equality_tolerance": 1e-06
+  },
+  "subsets": {
+    "factRuEval2016": {
+      "synonymic": 0.966026123751462,
+      "masked": 0.8776885874839515
+    },
+    "synthetic": {
+      "synonymic": 0.8539126651982466,
+      "masked": 0.4182226251810789
+    },
+    "negative": {
+      "synonymic": 0.9999999975164732,
+      "masked": 1.0
+    }
+  },
+  "changed_documents": {
+    "count": 365,
+    "synonymic": 0.8916561318675666,
+    "masked": 0.5732282841946162
+  }
+}

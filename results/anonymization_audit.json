@@ -1,0 +1,30 @@
+{
+  "seed_for_reproducible_experiment": 12012,
+  "default_rng": "SystemRandom; fresh session for each independent call",
+  "changed_detected_entities": {
+    "NAME": 1002,
+    "SURNAME": 1533,
+    "PASSPORT": 240,
+    "INN": 240,
+    "BANK_CARD": 240,
+    "OGRNIP": 240,
+    "EMAIL": 240,
+    "IP": 240,
+    "BIRTH_CERT": 240,
+    "KLADR": 240
+  },
+  "structured_gold_checks": {
+    "PASSPORT": 240,
+    "INN": 240,
+    "BANK_CARD": 240,
+    "OGRNIP": 240,
+    "EMAIL": 240,
+    "IP": 240,
+    "BIRTH_CERT": 240,
+    "KLADR": 240
+  },
+  "gold_checks_total": 1920,
+  "failures": [],
+  "segments": 1022,
+  "session_scope": "one document; seed 12012 + document index; mappings shared across a document"
+}

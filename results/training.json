@@ -1,0 +1,77 @@
+{
+  "base_model": "DeepPavlov/rubert-base-cased",
+  "seed": 12012,
+  "device": "cuda",
+  "configuration": {
+    "epochs": 8,
+    "batch_size": 4,
+    "lr": 5e-05,
+    "train_layers": 4
+  },
+  "train_windows": 1040,
+  "validation_windows": 188,
+  "trainable_parameters": 28355333,
+  "selection": "maximum validation BIO weighted F1; test not used",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.25906248288576117,
+      "validation_bio_weighted_f1": 0.897170871559633,
+      "validation_bio_macro_f1": 0.6002484709480123,
+      "elapsed_seconds": 28.3443341255188
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.004314537256924758,
+      "validation_bio_weighted_f1": 0.9079483467031891,
+      "validation_bio_macro_f1": 0.6081327854953368,
+      "elapsed_seconds": 56.44177198410034
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0025968262874812354,
+      "validation_bio_weighted_f1": 0.8897033710969882,
+      "validation_bio_macro_f1": 0.595689992631482,
+      "elapsed_seconds": 84.84430360794067
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0016647638048128172,
+      "validation_bio_weighted_f1": 0.9081759941728378,
+      "validation_bio_macro_f1": 0.6077302393876854,
+      "elapsed_seconds": 112.1251904964447
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.001111349819509017,
+      "validation_bio_weighted_f1": 0.9118681592347496,
+      "validation_bio_macro_f1": 0.6105400595103112,
+      "elapsed_seconds": 140.48446822166443
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0008807861630954833,
+      "validation_bio_weighted_f1": 0.887755080496173,
+      "validation_bio_macro_f1": 0.8146388668953989,
+      "elapsed_seconds": 169.34841990470886
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0007160941313486546,
+      "validation_bio_weighted_f1": 0.908462877624168,
+      "validation_bio_macro_f1": 0.8286396996074415,
+      "elapsed_seconds": 198.58518147468567
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0006791983914669029,
+      "validation_bio_weighted_f1": 0.9185722057226339,
+      "validation_bio_macro_f1": 0.8355016218111285,
+      "elapsed_seconds": 239.8631682395935
+    }
+  ],
+  "best_validation_f1": 0.9185722057226339,
+  "train_sha256": "2a05b6031a599b2ed5882563dc5b310dfb0d188b84ef94899dd67f76763daaa9",
+  "validation_sha256": "fb0e6023d2f862a41ebe3e77e2fc72dda01c371a19b867a52ef8612b33b68f58",
+  "hardware": "NVIDIA GeForce RTX 3060 Laptop GPU"
+}

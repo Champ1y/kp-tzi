@@ -1,0 +1,141 @@
+{
+  "seed": 20261124,
+  "fact_archive_sha256": "95643f507b12d568f25edb1be0fac1bb83733fb8a3b8e1d35da4f4922d3ee79f",
+  "annotation": "Person name/surname spans; other classes inserted with independent offsets",
+  "overlap_resolution": [
+    {
+      "id": "book_288",
+      "before": 16,
+      "after": 14
+    },
+    {
+      "id": "book_367",
+      "before": 10,
+      "after": 9
+    }
+  ],
+  "splits": {
+    "train": {
+      "documents": 977,
+      "sources": {
+        "factRuEval2016": 97,
+        "synthetic": 800,
+        "negative": 80
+      },
+      "entities": {
+        "SURNAME": 1359,
+        "NAME": 1229,
+        "INN": 800,
+        "PASSPORT": 800,
+        "BANK_CARD": 800,
+        "OGRNIP": 800,
+        "IP": 800,
+        "EMAIL": 800,
+        "BIRTH_CERT": 800,
+        "KLADR": 800
+      },
+      "documents_per_label": {
+        "NAME": 882,
+        "SURNAME": 881,
+        "IP": 800,
+        "EMAIL": 800,
+        "PASSPORT": 800,
+        "OGRNIP": 800,
+        "BANK_CARD": 800,
+        "KLADR": 800,
+        "INN": 800,
+        "BIRTH_CERT": 800
+      },
+      "sha256": "2a05b6031a599b2ed5882563dc5b310dfb0d188b84ef94899dd67f76763daaa9"
+    },
+    "validation": {
+      "documents": 169,
+      "sources": {
+        "factRuEval2016": 25,
+        "synthetic": 120,
+        "negative": 24
+      },
+      "entities": {
+        "NAME": 220,
+        "SURNAME": 249,
+        "PASSPORT": 120,
+        "INN": 120,
+        "BANK_CARD": 120,
+        "OGRNIP": 120,
+        "EMAIL": 120,
+        "IP": 120,
+        "BIRTH_CERT": 120,
+        "KLADR": 120
+      },
+      "documents_per_label": {
+        "NAME": 141,
+        "SURNAME": 142,
+        "EMAIL": 120,
+        "IP": 120,
+        "PASSPORT": 120,
+        "OGRNIP": 120,
+        "BANK_CARD": 120,
+        "KLADR": 120,
+        "INN": 120,
+        "BIRTH_CERT": 120
+      },
+      "sha256": "fb0e6023d2f862a41ebe3e77e2fc72dda01c371a19b867a52ef8612b33b68f58"
+    },
+    "test": {
+      "documents": 420,
+      "sources": {
+        "factRuEval2016": 132,
+        "synthetic": 240,
+        "negative": 48
+      },
+      "entities": {
+        "NAME": 1043,
+        "SURNAME": 1493,
+        "PASSPORT": 240,
+        "INN": 240,
+        "BANK_CARD": 240,
+        "OGRNIP": 240,
+        "EMAIL": 240,
+        "IP": 240,
+        "BIRTH_CERT": 240,
+        "KLADR": 240
+      },
+      "documents_per_label": {
+        "NAME": 366,
+        "SURNAME": 365,
+        "EMAIL": 240,
+        "IP": 240,
+        "PASSPORT": 240,
+        "OGRNIP": 240,
+        "BANK_CARD": 240,
+        "KLADR": 240,
+        "INN": 240,
+        "BIRTH_CERT": 240
+      },
+      "sha256": "b81a2a7ef0bb53e3852c6013d0c9f5c290e40470318a06994df9bd647badcb52"
+    }
+  },
+  "cross_split_checks": [
+    {
+      "splits": [
+        "train",
+        "validation"
+      ],
+      "duplicate_texts": 0
+    },
+    {
+      "splits": [
+        "train",
+        "test"
+      ],
+      "duplicate_texts": 0
+    },
+    {
+      "splits": [
+        "validation",
+        "test"
+      ],
+      "duplicate_texts": 0
+    }
+  ]
+}

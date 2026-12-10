@@ -1,0 +1,8 @@
+torch==2.6.0
+transformers==4.51.3
+scikit-learn==1.6.1
+pymorphy3==2.0.6
+Faker==37.1.0
+requests==2.32.3
+bert-score==0.3.13
+numpy==2.4.6
